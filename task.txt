@@ -1,0 +1,32 @@
+4) QuickPolls — Poll Creation & Voting
+Problem
+Users can create polls and vote on them. Results are displayed instantly.
+
+Data Model
+Poll {
+  _id: ObjectId,
+  userId: ObjectId,
+  question: string,
+  options:[ { text:string, votes:number } ],
+  createdAt: Date
+}
+
+Vote {
+  _id: ObjectId,
+  pollId: ObjectId,
+  userId: ObjectId,
+  optionIndex: number
+}
+API Design
+POST /polls
+{ "question":"Which JS framework?","options":["React","Vue","Angular"] }
+GET /polls Response:
+[
+  { "id":"p1","question":"Which JS framework?","options":[{"text":"React","votes":3},{"text":"Vue","votes":1}] }
+]
+POST /polls/:id/vote
+{ "optionIndex":0 }
+Frontend Pages
+Create Poll Page → question + dynamic option fields
+Poll List → all polls with link to detail page
+Poll Detail → voting buttons + live results bar chart

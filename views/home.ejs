@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>QuickPolls</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <h1 class="mb-4 text-center">QuickPolls</h1>
+
+    <!-- Create Poll Button -->
+    <div class="mb-4 text-center">
+      <a href="/polls/new" class="btn btn-primary btn-lg">Create New Poll</a>
+    </div>
+
+    <!-- Polls List -->
+    <div class="card">
+      <div class="card-header">
+        <h4 class="mb-0">All Polls</h4>
+      </div>
+      <ul class="list-group list-group-flush">
+        <% if (!polls || polls.length === 0) { %>
+          <li class="list-group-item text-center">No polls yet.</li>
+        <% } else { %>
+          <% polls.forEach(function(poll) { %>
+            <li class="list-group-item d-flex justify-content-between align-items-center flex-column flex-md-row">
+              <div>
+                <strong><%= poll.question %></strong><br/>
+                <small>
+                  <% poll.options.slice(0,2).forEach(function(opt, idx){ %>
+                    <%= opt.text %><%= idx < 1 && poll.options.length > 2 ? ', ...' : '' %>
+                  <% }) %> | <%= poll.options.reduce((sum, opt) => sum + opt.votes, 0) %> total votes
+                </small>
+              </div>
+              <div class="mt-2 mt-md-0">
+                <a href="/polls/<%= poll._id %>" class="btn btn-sm btn-outline-primary">View / Vote</a>
+              </div>
+            </li>
+          <% }) %>
+        <% } %>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
