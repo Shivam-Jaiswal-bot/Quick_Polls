@@ -36,11 +36,25 @@ cd Quick_Polls
 
 ├─ .gitignore
 └─ README.md
+```
 
-## Install Dependencies
+2. **Install Dependencies:**
 
 To install all required packages, run:
 
 ```bash
 npm install
+```
+
+3. **Start the Server:**
+
+```npm start
+```
+
+4. **Open in your Browser:**
+
+```http://localhost:8004
+```
+
+
 
