@@ -36,3 +36,11 @@ cd Quick_Polls
 
 ├─ .gitignore
 └─ README.md
+
+## Install Dependencies
+
+To install all required packages, run:
+
+```bash
+npm install
+
