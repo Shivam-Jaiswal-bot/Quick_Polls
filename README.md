@@ -1,3 +1,4 @@
+
 # Quick_Polls
 
 Quick_Polls is a simple Node.js application that allows users to create polls, vote on options, and see real-time results. It uses **Express.js**, **EJS** templating, **MongoDB Atlas**, and **Axios** for frontend API calls.
@@ -57,6 +58,8 @@ npm start
 ```bash
 http://localhost:8004
 ```
+
+![Uploading Screenshot 2025-09-15 at 11.40.06 AM.png…]()
 
 
 
