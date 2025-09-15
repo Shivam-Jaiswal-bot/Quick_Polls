@@ -48,12 +48,14 @@ npm install
 
 3. **Start the Server:**
 
-```npm start
+```bash
+npm start
 ```
 
 4. **Open in your Browser:**
 
-```http://localhost:8004
+```bash
+http://localhost:8004
 ```
 
 
