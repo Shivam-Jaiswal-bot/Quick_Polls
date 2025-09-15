@@ -59,7 +59,15 @@ npm start
 http://localhost:8004
 ```
 
-![Uploading Screenshot 2025-09-15 at 11.40.06 AM.png…]()
+## Available Routes
+
+The application has the following routes:
+
+- **`/polls`** → List all polls  
+- **`/polls/new`** → Create a new poll  
+- **`/polls/:id`** → View a specific poll and vote  
+- **`/polls/:id/vote`** → Submit a vote for a poll
+
 
 
 
